@@ -1,0 +1,27 @@
+/* برای اطمینان از رندر صحیح فونت‌های فارسی در مرورگرهایی که از RTL پشتیبانی ضعیف دارند */
+body {
+    font-family: Tahoma, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+/* استایل دهی به حباب‌های پیام */
+.message-bubble {
+    max-width: 75%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    word-wrap: break-word;
+    line-height: 1.5;
+}
+
+.my-message {
+    background-color: #DCF8C6; /* سبز روشن برای پیام‌های خودی */
+    align-self: flex-start;
+    margin-right: auto;
+    border-bottom-right-radius: 5px;
+}
+
+.other-message {
+    background-color: #E5E5EA; /* خاکستری روشن برای پیام‌های دیگران */
+    align-self: flex-end;
+    margin-left: auto;
+    border-bottom-left-radius: 5px;
+}
